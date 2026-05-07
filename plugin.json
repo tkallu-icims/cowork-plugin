@@ -1,0 +1,10 @@
+{
+  "name": "cowork-os",
+  "description": "A Copilot CLI plugin that handles workspace setup, memory management, and subfolder creation. Initialize workspaces with a guided setup, manage persistent memory across sessions, and create isolated project subfolders.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cowork OS"
+  },
+  "keywords": ["workspace", "memory", "productivity", "organization", "subfolders"],
+  "skills": "skills/"
+}
